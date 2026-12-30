@@ -1,0 +1,6 @@
+{
+  "name": "DualPad 5",
+  "description": "Controlador Bluetooth HID estilo DualSense de PS5 con baja latencia y completamente libre de anuncios, ideal para jugar en Smart TV.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,95 @@
+<resources>
+    <string name="app_name">DualPad 5</string>
+
+    <!-- Status & Navigation -->
+    <string name="status_connected">CONECTADO</string>
+    <string name="status_connecting">CONECTANDO…</string>
+    <string name="status_ready">LISTO PARA TV</string>
+    <string name="status_disconnected">SIN CONEXIÓN</string>
+    <string name="status_bt_off">BT APAGADO</string>
+    <string name="status_no_permission">PERMISO BT</string>
+    <string name="status_unsupported">NO COMPATIBLE</string>
+    <string name="badge_no_ads">SIN ANUNCIOS</string>
+
+    <!-- Top bar actions -->
+    <string name="cd_bluetooth_menu">Conexión Bluetooth con TV</string>
+    <string name="cd_settings_menu">Ajustes del control</string>
+    <string name="cd_fullscreen_toggle">Alternar vista compacta</string>
+    <string name="cd_lock_rotation">Girar pantalla</string>
+    <string name="cd_close">Cerrar</string>
+    <string name="cd_back">Volver</string>
+
+    <!-- Controller buttons content descriptions -->
+    <string name="cd_btn_l2">Gatillo L2</string>
+    <string name="cd_btn_l1">Botón L1</string>
+    <string name="cd_btn_r2">Gatillo R2</string>
+    <string name="cd_btn_r1">Botón R1</string>
+    <string name="cd_btn_create">Botón Create</string>
+    <string name="cd_btn_options">Botón Options</string>
+    <string name="cd_btn_touchpad">Panel táctil DualSense</string>
+    <string name="cd_btn_ps">Botón inicio del mando</string>
+    <string name="cd_btn_mute">Botón silenciar micrófono</string>
+    <string name="cd_btn_triangle">Triángulo</string>
+    <string name="cd_btn_circle">Círculo</string>
+    <string name="cd_btn_cross">Equis</string>
+    <string name="cd_btn_square">Cuadrado</string>
+    <string name="cd_dpad">Cruceta direccional</string>
+    <string name="cd_stick_left">Joystick izquierdo</string>
+    <string name="cd_stick_right">Joystick derecho</string>
+    <string name="cd_btn_l3">Botón L3</string>
+    <string name="cd_btn_r3">Botón R3</string>
+
+    <!-- Bluetooth Sheet -->
+    <string name="bt_title">Conexión Bluetooth TV</string>
+    <string name="bt_subtitle">Protocolo HID nativo · Baja latencia · Sin apps extra</string>
+    <string name="bt_grant_permission">Permitir Bluetooth</string>
+    <string name="bt_enable">Activar Bluetooth</string>
+    <string name="bt_discoverable">Hacer visible para TV</string>
+    <string name="bt_discoverable_desc">Tu TV podrá encontrar este teléfono como “DualPad 5” durante 5 minutos.</string>
+    <string name="bt_register_hid">Reiniciar perfil HID</string>
+    <string name="bt_paired_devices">Dispositivos emparejados</string>
+    <string name="bt_no_devices">No hay televisores ni equipos emparejados todavía.</string>
+    <string name="bt_no_devices_hint">Pulsa “Hacer visible para TV” o empareja el teléfono desde los ajustes Bluetooth de tu Smart TV.</string>
+    <string name="bt_connect">Conectar</string>
+    <string name="bt_disconnect">Desconectar</string>
+    <string name="bt_connected_label">Conectado</string>
+    <string name="bt_telemetry_title">Telemetría en vivo</string>
+    <string name="bt_latency_label">Envío</string>
+    <string name="bt_rate_label">Tasa</string>
+    <string name="bt_packets_label">Paquetes</string>
+    <string name="bt_guide_title">Cómo conectar a tu Smart TV</string>
+    <string name="bt_guide_step_1">1. En tu Smart TV (Android TV, Google TV, Samsung o LG), abre Ajustes → Mandos y Bluetooth.</string>
+    <string name="bt_guide_step_2">2. Pulsa “Hacer visible para TV” aquí y selecciona “DualPad 5” en tu televisor.</string>
+    <string name="bt_guide_step_3">3. Al emparejarse, tócalo en la lista inferior para jugar al instante sin latencia.</string>
+    <string name="bt_api_unsupported">Este dispositivo requiere Android 9 (Pie) o superior para actuar como mando Bluetooth HID nativo.</string>
+    <string name="bt_hid_unavailable">Este hardware o emulador no expone el perfil Bluetooth HID Device. Puedes probar la respuesta completa de botones y joysticks en pantalla.</string>
+    <string name="bt_open_system_settings">Ajustes Bluetooth</string>
+
+    <!-- Settings Sheet -->
+    <string name="settings_title">Ajustes del control</string>
+    <string name="settings_subtitle">100% libre de anuncios · Sin rastreo · Datos locales</string>
+    <string name="settings_section_appearance">Apariencia</string>
+    <string name="settings_skin_label">Edición del chasis</string>
+    <string name="settings_lightbar_label">Barra de luz LED</string>
+    <string name="settings_classic_colors">Símbolos clásicos a color (△ ○ × □)</string>
+    <string name="settings_classic_colors_desc">Muestra verde, rojo, azul y rosa en los botones de acción.</string>
+    <string name="settings_section_feel">Respuesta y precisión</string>
+    <string name="settings_haptics">Vibración háptica</string>
+    <string name="settings_haptics_desc">Respuesta táctil instantánea al pulsar botones y gatillos.</string>
+    <string name="settings_haptics_intensity">Intensidad de vibración</string>
+    <string name="settings_sensitivity">Sensibilidad de joysticks</string>
+    <string name="settings_deadzone">Zona muerta (Deadzone)</string>
+    <string name="settings_ultra_low_latency">Modo Ultra Baja Latencia</string>
+    <string name="settings_ultra_low_latency_desc">Envía reportes HID de 9 bytes al instante (hasta 250 Hz).</string>
+    <string name="settings_show_l3_r3">Mostrar botones L3 / R3</string>
+    <string name="settings_show_l3_r3_desc">Botones rápidos dedicados junto a cada joystick para shooters.</string>
+    <string name="settings_gyro_aim">Apuntado con giroscopio</string>
+    <string name="settings_gyro_aim_desc">Usa el sensor del teléfono para afinar el joystick derecho (R).</string>
+    <string name="settings_show_touchpad_coords">Mostrar indicador táctil</string>
+    <string name="settings_no_ads_title">Compromiso Cero Anuncios</string>
+    <string name="settings_no_ads_desc">DualPad 5 no contiene publicidad, banners, compras ocultas ni conexión a servidores externos.</string>
+    <string name="settings_reset">Restablecer valores</string>
+
+    <!-- Portrait hint -->
+    <string name="portrait_rotate_hint">Gira a horizontal para modo consola completa</string>
+</resources>
